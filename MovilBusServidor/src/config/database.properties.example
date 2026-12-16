@@ -1,0 +1,17 @@
+# Configuracion de la base de datos del servidor RMI MovilBus.
+# Copie este archivo como database.properties y ajuste los valores:
+#
+#   Windows:  copy database.properties.example database.properties
+#   Linux:    cp database.properties.example database.properties
+#
+# Tambien se puede omitir el archivo y definir las variables de entorno
+# MOVILBUS_DB_SERVER, MOVILBUS_DB_NAME, MOVILBUS_DB_USER y MOVILBUS_DB_PASSWORD
+# (o las propiedades -Dmovilbus.db.*), que tienen prioridad.
+#
+# En Windows el servidor con instancia se escribe con doble barra:
+#   db.server=localhost\\SQLEXPRESS
+#   db.server=192.168.1.10\\SQLSERVERDESAPP
+db.server=localhost
+db.name=MovilBusDB
+db.user=sa
+db.password=CAMBIAR_ESTA_CLAVE
