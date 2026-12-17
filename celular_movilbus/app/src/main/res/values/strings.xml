@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MovilBus</string>
+
+    <!-- Login -->
+    <string name="login_subtitulo">Gestión de Transporte Interprovincial</string>
+    <string name="login_usuario">Usuario (DNI o código)</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_servidor">URL de la API</string>
+    <string name="login_servidor_ayuda">Servidor RMI: http://192.168.1.10:8080/MovilBusRMI/api/ (en el emulador: 10.0.2.2:8080/MovilBusRMI)</string>
+    <string name="login_entrar">Ingresar al sistema</string>
+    <string name="login_verificando">Verificando credenciales…</string>
+    <string name="login_error_vacio">Escribe tu usuario y contraseña.</string>
+    <string name="login_error_url">La URL de la API no es válida.</string>
+
+    <!-- Panel principal -->
+    <string name="panel_titulo">Panel administrativo</string>
+    <string name="panel_bienvenido">Bienvenido, %1$s</string>
+    <string name="panel_rol">Rol: %1$s</string>
+    <string name="panel_cerrar_sesion">Cerrar sesión</string>
+    <string name="panel_servidor">API: %1$s</string>
+    <string name="panel_descripcion_admin">Panel de control operativo de MovilBus. Administra tu flota de buses, conductores, rutas y programa viajes desde un solo lugar.</string>
+    <string name="panel_descripcion_vendedor">Panel de ventas de MovilBus. Vende pasajes y consulta el historial de ventas de forma rápida y segura.</string>
+
+    <!-- Módulos (los mismos del sidebar/dashboard del web) -->
+    <string name="modulo_conductores">Conductores</string>
+    <string name="modulo_conductores_desc">Gestión completa del personal de conducción.</string>
+    <string name="modulo_buses">Buses</string>
+    <string name="modulo_buses_desc">Registra nuevas unidades con generación automática de asientos.</string>
+    <string name="modulo_ciudades">Ciudades</string>
+    <string name="modulo_ciudades_desc">Administra el directorio de ciudades y departamentos.</string>
+    <string name="modulo_rutas">Rutas</string>
+    <string name="modulo_rutas_desc">Define rutas comerciales con tarifas base.</string>
+    <string name="modulo_viajes">Viajes</string>
+    <string name="modulo_viajes_desc">Programación de viajes con asignación de tripulación.</string>
+    <string name="modulo_venta">Vender Pasaje</string>
+    <string name="modulo_venta_desc">Venta de pasajes con selección interactiva de asientos.</string>
+    <string name="modulo_historial">Historial de Ventas</string>
+    <string name="modulo_historial_desc">Consulta todas las ventas de pasajes realizadas.</string>
+
+    <!-- Listas -->
+    <string name="lista_nuevo">Nuevo</string>
+    <string name="lista_vacia">Todavía no hay registros.</string>
+    <string name="lista_cargando">Cargando…</string>
+    <string name="lista_error">No se pudieron cargar los datos.</string>
+    <string name="lista_sin_coincidencias">Ningún registro coincide con el filtro aplicado.</string>
+
+    <!-- Filtros de listas -->
+    <string name="accion_filtrar">Filtrar</string>
+    <string name="filtro_titulo">Filtrar lista</string>
+    <string name="filtro_ayuda">Filtra por DNI, por estado o por ambos. Deja los campos vacíos para ver todo.</string>
+    <string name="filtro_dni">DNI del cliente</string>
+    <string name="filtro_todos">Todos los estados</string>
+    <string name="filtro_aplicar">Aplicar</string>
+    <string name="filtro_limpiar">Limpiar</string>
+    <string name="filtro_resumen_dni">DNI %1$s</string>
+    <string name="accion_reintentar">Reintentar</string>
+
+    <!-- Formularios -->
+    <string name="accion_guardar">Guardar</string>
+    <string name="accion_eliminar">Dar de baja</string>
+    <string name="accion_actualizar">Actualizar</string>
+    <string name="accion_cancelar">Cancelar</string>
+    <string name="accion_aceptar">Aceptar</string>
+    <string name="guardando">Guardando…</string>
+
+    <string name="campo_placa">Placa de rodaje</string>
+    <string name="campo_placa_ejemplo">Ej: ABC-123</string>
+    <string name="campo_marca">Marca</string>
+    <string name="campo_marca_ejemplo">Ej: Scania</string>
+    <string name="campo_modelo">Modelo</string>
+    <string name="campo_modelo_ejemplo">Ej: Marcopolo G8</string>
+    <string name="campo_asientos">Asientos</string>
+    <string name="campo_pisos">Pisos</string>
+    <string name="campo_servicio">Servicio</string>
+    <string name="campo_estado">Estado</string>
+    <string name="campo_dni">DNI</string>
+    <string name="campo_nombre">Nombre</string>
+    <string name="campo_apellido">Apellido</string>
+    <string name="campo_licencia">Nro. de licencia</string>
+    <string name="campo_departamento">Departamento</string>
+    <string name="campo_origen">Origen</string>
+    <string name="campo_destino">Destino</string>
+    <string name="campo_duracion">Duración (horas)</string>
+    <string name="campo_precio">Precio base (S/)</string>
+    <string name="campo_bus">Bus</string>
+    <string name="campo_ruta">Ruta</string>
+    <string name="campo_fecha">Fecha de salida</string>
+    <string name="campo_hora">Hora de salida</string>
+    <string name="campo_tripulacion">Tripulación</string>
+    <string name="campo_tripulacion_ayuda">El primero será el piloto principal y el resto pilotos de relevo.</string>
+
+    <string name="validacion_obligatorio">Este campo es obligatorio.</string>
+    <string name="validacion_numero">Ingresa un número válido.</string>
+    <string name="validacion_selecciona">Selecciona una opción.</string>
+    <string name="validacion_tripulacion">Selecciona al menos un conductor.</string>
+    <string name="validacion_fecha">Elige la fecha y hora de salida.</string>
+    <string name="validacion_dni">El DNI debe tener 8 dígitos.</string>
+    <string name="validacion_rutas_iguales">El origen y el destino deben ser diferentes.</string>
+
+    <string name="accion_elegir_fecha">Fecha: %1$s</string>
+    <string name="accion_elegir_hora">Hora: %1$s</string>
+    <string name="viaje_sin_conductores">No hay conductores disponibles. Registra uno en el módulo Conductores.</string>
+    <string name="viaje_sin_rutas">No hay rutas activas. Crea una ruta primero.</string>
+    <string name="viaje_sin_buses">No hay buses activos. Registra un bus primero.</string>
+
+    <string name="titulo_nuevo_bus">Nuevo bus</string>
+    <string name="titulo_editar_bus">Editar bus</string>
+    <string name="titulo_nuevo_conductor">Nuevo conductor</string>
+    <string name="titulo_editar_conductor">Editar conductor</string>
+    <string name="titulo_nueva_ciudad">Nueva ciudad</string>
+    <string name="titulo_editar_ciudad">Editar ciudad</string>
+    <string name="titulo_nueva_ruta">Nueva ruta</string>
+    <string name="titulo_editar_ruta">Editar ruta</string>
+    <string name="titulo_nuevo_viaje">Programar viaje</string>
+    <string name="titulo_buses">Flota de buses</string>
+    <string name="titulo_conductores">Conductores</string>
+    <string name="titulo_ciudades">Ciudades</string>
+    <string name="titulo_rutas">Rutas comerciales</string>
+    <string name="titulo_viajes">Programación de viajes</string>
+
+    <string name="ayuda_bus_inmutable">La capacidad, los pisos y el servicio solo se definen al crear el bus, porque los asientos ya fueron generados.</string>
+    <string name="mensaje_bus_creado">Bus registrado y asientos generados.</string>
+    <string name="mensaje_guardado">Cambios guardados.</string>
+    <string name="mensaje_baja">Registro dado de baja.</string>
+    <string name="mensaje_viaje_creado">Viaje programado con su tripulación.</string>
+
+    <string name="confirmar_baja_titulo">¿Dar de baja el registro?</string>
+    <string name="confirmar_baja_mensaje">Dejará de aparecer como activo, pero no se borrará de la base de datos.</string>
+
+    <string name="viaje_cancelar">Cancelar viaje</string>
+    <string name="viaje_cancelar_titulo">¿Cancelar este viaje?</string>
+    <string name="viaje_cancelar_mensaje">La tripulación volverá a quedar disponible.</string>
+    <string name="viaje_cancelado">Viaje cancelado.</string>
+    <string name="viaje_tripulacion">Tripulación: %1$s</string>
+    <string name="viaje_sin_tripulacion">Sin tripulación asignada</string>
+
+    <!-- Ventas y pasajes -->
+    <string name="titulo_historial_ventas">Historial de ventas</string>
+    <string name="titulo_vender_pasaje">Vender pasaje</string>
+    <string name="titulo_pasaje">Pasaje #%1$d</string>
+    <string name="campo_viaje">Viaje</string>
+    <string name="campo_asiento">Asiento</string>
+    <string name="campo_metodo_pago">Método de pago</string>
+    <string name="venta_ayuda">Elige un viaje programado para ver los asientos libres y su precio.</string>
+    <string name="venta_precio">Precio del pasaje: S/ %1$s</string>
+    <string name="venta_asiento_opcion">Asiento %1$d · S/ %2$s</string>
+    <string name="venta_sin_viajes">No hay viajes programados. Programa un viaje primero.</string>
+    <string name="venta_sin_asientos">No quedan asientos disponibles en este viaje.</string>
+    <string name="venta_pasaje_emitido">Pasaje #%1$d emitido correctamente.</string>
+    <string name="vender_pasaje_accion">Emitir pasaje</string>
+    <string name="venta_anular">Anular pasaje</string>
+    <string name="venta_anular_titulo">¿Anular este pasaje?</string>
+    <string name="venta_anular_mensaje">El pasaje figurará como ANULADO y el asiento volverá a quedar libre para otra venta.</string>
+    <string name="venta_anulada">Pasaje anulado.</string>
+    <string name="accion_cerrar">Cerrar</string>
+
+    <!-- Encomiendas y citas -->
+    <string name="modulo_encomiendas">Encomiendas</string>
+    <string name="modulo_encomiendas_desc">Registro y seguimiento de envíos de paquetes.</string>
+    <string name="titulo_encomiendas">Encomiendas</string>
+    <string name="titulo_citas">Citas agendadas</string>
+    <string name="titulo_nueva_encomienda">Nueva encomienda</string>
+    <string name="campo_descripcion">Descripción del contenido</string>
+    <string name="campo_peso">Peso (kg)</string>
+    <string name="campo_precio_envio">Precio de envío (S/)</string>
+    <string name="campo_remitente">Remitente (quién envía)</string>
+    <string name="campo_destinatario">Destinatario (quién recibe)</string>
+    <string name="encomienda_ayuda">Elige el viaje, los datos del remitente y del destinatario, y lo que se envía.</string>
+    <string name="encomienda_etiqueta">Encomienda #%1$d</string>
+    <string name="encomienda_marcar_viaje">Marcar en viaje</string>
+    <string name="encomienda_marcar_entregado">Marcar entregado</string>
+    <string name="encomienda_anular">Anular encomienda</string>
+    <string name="encomienda_anular_titulo">¿Anular esta encomienda?</string>
+    <string name="encomienda_anular_mensaje">Figurará como ANULADA; el envío y su pago no se borran.</string>
+    <string name="encomienda_registrada">Encomienda #%1$d registrada.</string>
+    <string name="encomienda_estado_actualizado">Estado de la encomienda actualizado.</string>
+    <string name="encomienda_peso_invalido">El peso debe ser mayor que cero.</string>
+    <string name="encomienda_precio_invalido">El precio debe ser mayor que cero.</string>
+    <string name="guardar_encomienda">Registrar encomienda</string>
+    <string name="menu_citas">Citas agendadas</string>
+    <string name="cita_confirmar">Confirmar cita</string>
+    <string name="cita_completar">Marcar completada</string>
+    <string name="cita_cancelar">Cancelar cita</string>
+    <string name="cita_cancelar_titulo">¿Cancelar esta cita?</string>
+    <string name="cita_cancelar_mensaje">La cita dejará de estar pendiente para el cliente.</string>
+    <string name="cita_etiqueta">Cita #%1$d</string>
+    <string name="cita_estado_actualizado">Estado de la cita actualizado.</string>
+
+    <!-- Reportes del día -->
+    <string name="modulo_reportes">Reportes del día</string>
+    <string name="modulo_reportes_desc">Resumen de ventas y encomiendas registradas hoy.</string>
+    <string name="titulo_reportes">Reportes del día</string>
+    <string name="reporte_fecha">Hoy, %1$s</string>
+    <string name="reporte_ayuda">Totales de lo registrado en el día. Lo anulado se informa aparte y no suma al monto.</string>
+    <string name="reporte_ventas_titulo">Ventas del día</string>
+    <string name="reporte_ventas_detalle">Total: %1$d · Activos: %2$d · Anulados: %3$d</string>
+    <string name="reporte_monto_anulado">Monto anulado: S/ %1$s</string>
+    <string name="reporte_metodos">Por método de pago: %1$s</string>
+    <string name="reporte_metodo_item">%1$s S/ %2$s (%3$d)</string>
+    <string name="reporte_encomiendas_titulo">Encomiendas del día</string>
+    <string name="reporte_encomiendas_detalle">Total: %1$d · Anuladas: %2$d</string>
+    <string name="reporte_estados">Por estado: %1$s</string>
+    <string name="reporte_estado_item">%1$s %2$d (S/ %3$s)</string>
+    <string name="reporte_sin_movimientos">Sin movimientos hoy.</string>
+    <string name="reporte_sin_metodos">sin pagos registrados</string>
+
+    <string name="error_sesion">Tu sesión expiró. Vuelve a iniciar sesión.</string>
+    <string name="error_conexion">No se pudo conectar con el servidor. Revisa la URL de la API y tu conexión.</string>
+    <string name="error_generico">Ocurrió un error inesperado.</string>
+</resources>

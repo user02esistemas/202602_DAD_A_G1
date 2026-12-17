@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Identidad MovilBus -->
+    <color name="brand_primary">#0D6EFD</color>
+    <color name="brand_primary_dark">#0A58CA</color>
+    <color name="brand_secondary">#198754</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+
+    <!-- Superficies y textos -->
+    <color name="pantalla_fondo">#F4F6F9</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="texto_principal">#1F2933</color>
+    <color name="texto_secundario">#5F6B7A</color>
+    <color name="borde_suave">#E3E8EF</color>
+
+    <!-- Etiquetas de estado -->
+    <color name="estado_ok">#127A4B</color>
+    <color name="estado_ok_fondo">#E6F4EC</color>
+    <color name="estado_alerta">#9A5B00</color>
+    <color name="estado_alerta_fondo">#FFF3DF</color>
+    <color name="estado_off">#59636E</color>
+    <color name="estado_off_fondo">#EDF0F3</color>
+    <color name="estado_error">#B42318</color>
+    <color name="estado_error_fondo">#FDECEA</color>
+</resources>

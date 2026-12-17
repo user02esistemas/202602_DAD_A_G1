@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fab_margin">80dp</dimen>
+    <dimen name="margen_pantalla">64dp</dimen>
+    <dimen name="margen_vertical">20dp</dimen>
+    <dimen name="espacio_tarjetas">20dp</dimen>
+    <dimen name="radio_tarjeta">20dp</dimen>
+    <dimen name="ancho_maximo_login">480dp</dimen>
+    <dimen name="ancho_maximo_formulario">720dp</dimen>
+    <dimen name="icono_modulo">34dp</dimen>
+    <dimen name="icono_modulo_caja">64dp</dimen>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/accion_filtrar"
+        android:icon="@drawable/ic_filter"
+        android:title="@string/accion_filtrar"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/accion_citas"
+        android:icon="@drawable/ic_calendar"
+        android:title="@string/menu_citas"
+        app:showAsAction="always" />
+</menu>
