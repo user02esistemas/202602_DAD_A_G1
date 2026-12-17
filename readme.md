@@ -8,7 +8,7 @@ En el transporte interprovincial tradicional, la venta simultánea de asientos d
 
 * **Portal Público para Pasajeros (Web):** Permite consultar horarios y rutas disponibles, registrar cuentas de usuario (`CLIENTE_WEB`), comprar pasajes seleccionando ubicación de asiento en el bus y agendar citas para el envío de encomiendas.
 * **Panel Administrativo Web (`ADMINISTRADOR` y `VENDEDOR`):** Centraliza el mantenimiento operativo de flota (buses y generación automática de asientos por piso y servicio), conductores, ciudades, rutas comerciales y programación de viajes con tripulación asignada, además de la emisión y anulación de pasajes, gestión de encomiendas y reportes diarios.
-* **Aplicación Móvil Administrativa (`celular_movilbus`):** Herramienta interna nativa en Android diseñada para el personal de agencia y terminal. Replica los módulos operativos y comerciales del panel web según el rol del usuario autenticado, consumiendo los mismos servicios remotos a través de un puente JSON integrado en el servidor web.
+* **Aplicación Móvil Administrativa (`MovilBusClienteMovil`):** Herramienta interna nativa en Android diseñada para el personal de agencia y terminal. Replica los módulos operativos y comerciales del panel web según el rol del usuario autenticado, consumiendo los mismos servicios remotos a través de un puente JSON integrado en el servidor web.
 
 ### Control de Acceso y Roles
 
@@ -25,7 +25,7 @@ El sistema aplica control de acceso basado en roles tanto en el filtro web (`Aut
 El cliente web y la aplicación Android **nunca se conectan directamente a SQL Server**. Toda la lógica de negocio, validaciones de integridad, cálculo de tarifas y control de concurrencia reside en el servidor **Java RMI** (puerto `3239`), el cual actúa como único intermediario frente a la base de datos `MovilBusDB`.
 
 ```
-  [ App Android (celular_movilbus) ]
+  [ App Android (MovilBusClienteMovil) ]
                  |  HTTP + JSON (Bearer Token HMAC-SHA256)
                  v
   [ MovilBusWebCliente — Tomcat 11 :8080 ]  <-- Navegador Web (JSP / Servlets)
@@ -51,7 +51,7 @@ El cliente web y la aplicación Android **nunca se conectan directamente a SQL S
 | `MovilBusRMI/MovilBusInterface` | 10 DTOs `Serializable` (`Ciudad`, `Bus`, `Conductor`, `Ruta`, `Usuario`, `Viaje`, `Venta`, `Encomienda`, `CitaEncomienda`, `Cliente`) y sus 10 interfaces remotas. | `build/MovilBusInterface.jar` (Java 21) |
 | `MovilBusRMI/MovilBusServidor` | Implementación de los DAOs remotos (`UnicastRemoteObject`), reglas transaccionales y publicación en registro RMI (`ServidorSistema`). | Java 21 / `mssql-jdbc` |
 | `MovilBusRMI/MovilBusWebCliente` | Controles proxy RMI (`control.*`), Servlets, vistas JSP, filtro `AuthFilter` y puente REST `ApiServlet` (`/api/*`). | `build/MovilBusRMI.war` (Tomcat 11) |
-| `celular_movilbus/` | Aplicación móvil nativa Android (sin almacenamiento local; sincronización 100% en línea contra el puente `/api/*`). | Android SDK 35 / Java / Material Design |
+| `MovilBusClienteMovil/` | Aplicación móvil nativa Android (sin almacenamiento local; sincronización 100% en línea contra el puente `/api/*`). | Android SDK 35 / Java / Material Design |
 | `bd/MovilBusDB.sql` | Script DDL/DML con creación de tablas, claves foráneas, restricciones únicas y datos semilla iniciales. | Microsoft SQL Server |
 
 ## 3. Requisitos del Entorno
@@ -110,12 +110,12 @@ export MOVILBUS_RMI_HOSTNAME=127.0.0.1
    * **Portal Web:** `http://localhost:8080/MovilBusRMI/`
    * **Salud del puente API:** `http://localhost:8080/MovilBusRMI/api/health`
 
-### Paso 4: App Android (`celular_movilbus`)
+### Paso 4: App Android (`MovilBusClienteMovil`)
 
 Compilar el APK de depuración e instalarlo en un emulador o dispositivo conectado por USB:
 
 ```bash
-cd celular_movilbus
+cd MovilBusClienteMovil
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
