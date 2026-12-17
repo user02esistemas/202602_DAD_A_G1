@@ -297,10 +297,29 @@ body {
     justify-content: center;
     font-size: 4rem;
     color: white;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    transition: background-size .5s ease;
 }
-.service-card .card-img-top.premier-bg { background: var(--gradient-premier); }
-.service-card .card-img-top.presidencial-bg { background: var(--gradient-presidencial); }
-.service-card .card-img-top.ejecutivo-bg { background: var(--gradient-ejecutivo); }
+.service-card .card-img-top::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,.65) 0%, rgba(0,0,0,.15) 100%);
+    z-index: 0;
+}
+.service-card .card-img-top i {
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 2px 8px rgba(0,0,0,.5));
+    transition: transform .4s ease;
+}
+.service-card:hover .card-img-top { background-size: 115%; }
+.service-card:hover .card-img-top i { transform: scale(1.12); }
+.service-card .card-img-top.premier-bg { background-image: url('../imgs/Premier.jpg'); }
+.service-card .card-img-top.presidencial-bg { background-image: url('../imgs/Presidencial.jpg'); }
+.service-card .card-img-top.ejecutivo-bg { background-image: url('../imgs/EjecutivoVip.jpg'); }
 .service-card .card-body { padding: 1.5rem; }
 .service-card .card-title { font-weight: 700; font-size: 1.2rem; }
 .service-card .card-text { color: var(--mvb-text-light); font-size: .9rem; }
@@ -347,14 +366,35 @@ body {
     box-shadow: var(--shadow-lg);
 }
 .destino-card .destino-img {
-    height: 140px;
+    height: 160px;
     background: var(--gradient-primary);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 3rem;
     color: white;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    transition: background-size .5s ease;
 }
+.destino-card .destino-img::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,.6) 0%, rgba(0,0,0,.1) 100%);
+    z-index: 0;
+}
+.destino-card .destino-img i {
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 2px 6px rgba(0,0,0,.55));
+}
+.destino-card:hover .destino-img { background-size: 115%; }
+.destino-card .destino-img.chiclayo-bg { background-image: url('../imgs/Chiclayo.jpg'); }
+.destino-card .destino-img.lima-bg { background-image: url('../imgs/Lima.jpg'); }
+.destino-card .destino-img.trujillo-bg { background-image: url('../imgs/Trujillo.jpg'); }
+.destino-card .destino-img.piura-bg { background-image: url('../imgs/Piura.jpg'); }
 .destino-card .card-body { padding: 1rem 1.2rem; }
 .destino-card .destino-name { font-weight: 700; font-size: 1rem; }
 .destino-card .destino-price {
@@ -378,7 +418,10 @@ body {
    7. HERO SECTION
    ========================================================================== */
 .hero-section {
-    background: var(--gradient-hero);
+    background: linear-gradient(rgba(26,26,46,.85), rgba(26,26,46,.72)), url('../imgs/PanelFrontal.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
     min-height: 85vh;
     display: flex;
     align-items: center;
